@@ -14,6 +14,8 @@ This project uses Machine Learning to learn patterns from these factors and pred
 
 The trained model is integrated into a Streamlit web application where users can enter student details and instantly receive a predicted score.
 
+*Checkout :* https://mark-prediction.streamlit.app/
+
 ---
 
 ## 🎯 Objectives
